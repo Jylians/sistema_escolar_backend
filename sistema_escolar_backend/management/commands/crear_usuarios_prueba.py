@@ -48,7 +48,7 @@ class Command(BaseCommand):
                 )
             elif datos["rol"] == "maestro":
                 Maestros.objects.create(
-                    user=user, id_trabajador="MAE-001",
+                    user=user, id_trabajador="202600101",
                     fecha_nacimiento=timezone.make_aware(datetime(1985, 5, 20)),
                     telefono="2227654321", rfc="PUMA850520AB1", cubiculo="CCO4-101", edad=41,
                     area_investigacion="Desarrollo Web",
