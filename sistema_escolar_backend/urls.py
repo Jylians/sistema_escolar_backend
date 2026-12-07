@@ -6,6 +6,7 @@ from sistema_escolar_backend.views import administradores
 from sistema_escolar_backend.views import auth
 from sistema_escolar_backend.views import alumnos
 from sistema_escolar_backend.views import maestros
+from sistema_escolar_backend.views import graficas
 
 urlpatterns = [
     # Panel de administración de Django
@@ -20,6 +21,9 @@ urlpatterns = [
 
     path('maestros/', maestros.MaestrosView.as_view()),
     path('lista-maestros/', maestros.MaestrosAll.as_view()),
+
+    # Estadísticas para la sección de gráficas (solo administrador y maestro)
+    path('estadisticas/', graficas.EstadisticasView.as_view()),
 
     # Autenticación (Login y Logout)
     path('login/', auth.CustomAuthToken.as_view()),
